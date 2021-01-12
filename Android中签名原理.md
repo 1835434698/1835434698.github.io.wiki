@@ -5,8 +5,7 @@
 ### 1、打包资源文件，生成R.java文件
 
 aapt来打包res资源文件，生成R.java、resources.arsc和res文件
-
-![image-20191218161438441](data\typora-user-images\image-20191218161438441.png)
+![](https://github.com/1835434698/1835434698.github.io/blob/master/Android/Data/typora-user-images/image-20191218161438441.png)
 
 ### 2、处理aidl文件，生成相应的Java文件
 
