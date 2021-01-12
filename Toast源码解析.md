@@ -1,3 +1,6 @@
+Toast源码解析
+
+```java
 Toast.makeText(mApp, "", Toast.LENGTH_SHORT).show();
 //最终由NotificationManagerService负责show。
 
@@ -117,3 +120,4 @@ Toast.makeText(mApp, "", Toast.LENGTH_SHORT).show();
         }
     }
 
+```
