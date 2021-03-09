@@ -1,6 +1,7 @@
 # activity代理模式
 代理模式就是将插件的activity作为一个普通的java类，用一个代理activiy来调用维护其生命周期。
 ## 1、定义启动activity的action。
+
 public static final String PROXY_VIEW_ACTION = "com.hostapp.demo.VIEW";
         <activity android:name=".ProxyActivity">
             <intent-filter>
