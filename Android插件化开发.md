@@ -3,6 +3,7 @@
 ## 1、定义启动activity的action。
 
 public static final String PROXY_VIEW_ACTION = "com.hostapp.demo.VIEW";
+
         <activity android:name=".ProxyActivity">
             <intent-filter>
                 <action android:name="com.hostapp.demo.VIEW" />
@@ -12,6 +13,10 @@ public static final String PROXY_VIEW_ACTION = "com.hostapp.demo.VIEW";
         </activity>
 因为是代理，所以用action方式启动
 ## 2、定义interface IRemoteActivity
+
+
+
+    
 public interface IRemoteActivity {
     public void onStart();
     public void onRestart();
@@ -22,12 +27,13 @@ public interface IRemoteActivity {
     public void onDestroy();
     public void onCreate(Bundle savedInstanceState);
     public void setProxy(Activity proxyActivity, String dexPath);
-
-    /**
+    /**   
      * 获取当前Activity的启动模式
      */
     public int getLaunchMode();
 }
+
+
 目的是自定义插件activity的生命周期。
 ## 3、定义BasePluginActivityactivity 插件activity需要继承该类主要
 
