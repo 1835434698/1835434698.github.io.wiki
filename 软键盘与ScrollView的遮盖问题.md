@@ -4,7 +4,7 @@
 
 神一般的UI设计出神一般的交互，如下图，一个底部抽屉，抽屉有最低高度（不能完全消失）和最高高度，抽屉内部有滚动的内容（ScrollView），里面有edittext输入框。要求一、弹起键盘的时候文本框完全显示；要求二、抽屉最低高度时，后面布局可操作、可点击。
 
-<img src="/Users/allin1477/Documents/ws/AndroidStudio/mine/1835434698.github.io/Android/Data/typora-user-images/image-20210423173736034.png" alt="image-20210423173736034" style="zoom: 33%;" />
+![](https://github.com/1835434698/1835434698.github.io/blob/master/Android/Data/typora-user-images/image-20191218161438441.png)
 
 ## 二、解决思路。
 
